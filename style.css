@@ -1,152 +1,74 @@
-/* ============================================================
-   Nachbau der LMU-Seite "Retexte en page"
-   LMU-Gruen: #00883A
-   ============================================================ */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* Projektseite im Stil von lmu.de: Weiß, LMU-Grün, quadratische Kacheln ohne Rundungen */
+:root {
+    --gruen: #00883A;
+    --gruen-20: #cce7d8;
+    --gruen-hell: #eef6f1;
+    --schwarz: #232323;
+    --grau: #5f5f5f;
+    --weiss: #ffffff;
 }
-
+* { margin: 0; padding: 0; box-sizing: border-box; }
 body {
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    color: #000000;
-    max-width: 750px;
-    margin: 0 auto;
-    padding: 20px;
-    background-color: #ffffff;
-    line-height: 1.6;
-    font-size: 16px;
-}
-
-/* ---------- Kopfbereich ---------- */
-header {
-    border-bottom: 4px solid #00883A;
-    padding-bottom: 15px;
-    margin-bottom: 10px;
-}
-
-.logo-text {
-    font-size: 20px;
-    font-weight: bold;
-    color: #00883A;
-}
-
-.main-nav ul {
-    list-style: none;
-    margin-top: 10px;
-    display: flex;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.main-nav a {
-    color: #000000;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 15px;
-}
-
-.main-nav a:hover {
-    color: #00883A;
-    text-decoration: underline;
-}
-
-/* ---------- Breadcrumb ---------- */
-.breadcrumb {
-    font-size: 13px;
-    color: #555555;
-    margin: 10px 0 25px 0;
-}
-
-.breadcrumb a {
-    color: #00883A;
-    text-decoration: none;
-}
-
-.breadcrumb a:hover {
-    text-decoration: underline;
-}
-
-/* ---------- Hauptüberschrift ---------- */
-h1 {
-    font-size: 30px;
-    font-weight: bold;
-    color: #000000;
-    margin-bottom: 20px;
-}
-
-/* ---------- Fliesstext ---------- */
-p {
-    margin-bottom: 16px;
-}
-
-.lead {
+    font-family: "Compatil Fact", "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
     font-size: 17px;
+    line-height: 1.55;
+    color: var(--schwarz);
+    background: var(--weiss);
 }
+a { color: var(--gruen); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--schwarz); outline-offset: 2px; }
 
-/* Fette Zwischenueberschriften im Fliesstext */
-p strong {
-    color: #000000;
-}
+/* Inhalt auf 1200px zentriert, Flächen laufen über die volle Breite */
+header, .breadcrumb, main, footer { padding-inline: max(20px, calc((100% - 1200px) / 2)); }
 
-/* ---------- Links ---------- */
-a {
-    color: #00883A;
-    font-weight: normal;
-}
+header { border-bottom: 4px solid var(--gruen); padding-top: 24px; }
+.logo-text { font-size: 24px; font-weight: 700; color: var(--gruen); }
+.main-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 32px; margin-top: 18px; }
+.main-nav a { display: block; padding: 8px 0 12px; color: var(--schwarz); font-weight: 700; text-decoration: none; }
+.main-nav a:hover { color: var(--gruen); box-shadow: inset 0 -4px var(--gruen); }
 
-/* ---------- Listen mit gruenen Aufzaehlungszeichen (LMU-Stil) ---------- */
-ul.lmu-list {
-    list-style: square;
-    margin: 10px 0 20px 35px;
-}
+.breadcrumb { font-size: 14px; color: var(--grau); padding-block: 14px; }
+.breadcrumb a { text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
 
-ul.lmu-list li::marker {
-    color: #00883A;
-}
+h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.15; margin: 16px 0 24px; }
+h2 { font-size: 23px; line-height: 1.25; margin-bottom: 14px; }
+p { margin-bottom: 14px; }
+.kachel > :last-child, .kachel div > :last-child { margin-bottom: 0; }
 
-ul.lmu-list li {
-    margin-bottom: 6px;
-}
+/* ---------- Kachelraster ---------- */
+.raster { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
+.kachel { grid-column: span 12; padding: 28px; border: 1px solid var(--gruen-20); min-width: 0; }
+.hell { background: var(--gruen-hell); border-color: var(--gruen-hell); }
+.gruen { background: var(--gruen); border-color: var(--gruen); color: var(--weiss); }
+.lead { font-size: clamp(21px, 3vw, 28px); line-height: 1.4; max-width: 34em; }
+.gruen h2 { color: var(--weiss); }
 
-/* Teamliste ohne Aufzaehlungszeichen */
-ul.team-list {
-    list-style: none;
-    margin: 10px 0 20px 0;
-}
+ul.lmu-list { list-style: square; padding-left: 20px; margin-bottom: 14px; }
+ul.lmu-list li::marker { color: var(--gruen); }
+ul.lmu-list li, ul.team-list li { margin-bottom: 8px; }
+ul.team-list { list-style: none; }
+ul.team-list li { padding-bottom: 8px; border-bottom: 1px solid var(--gruen-20); }
 
-ul.team-list li {
-    margin-bottom: 6px;
-}
+/* Bildkacheln: Handschriftenseiten werden nicht beschnitten */
+.bild { display: flex; flex-direction: column; padding: 0; }
+.bild img { width: 100%; aspect-ratio: 1; object-fit: contain; background: var(--gruen-hell); flex: 1; min-height: 0; }
+.bild figcaption { font-size: 13px; color: var(--grau); padding: 10px 14px; }
 
-/* ---------- Bilder mit Bildnachweis ---------- */
-.inline-figure {
-    margin: 30px 0;
-    max-width: 420px;
-}
+/* ---------- Gephi ---------- */
+#netzwerk { background: var(--gruen-hell); min-height: 320px; display: grid; place-content: center; justify-items: center; text-align: center; padding: 20px; }
+#netzwerk.aktiv { display: block; padding: 0; }
+#netzwerk iframe { display: block; width: 100%; height: min(75vh, 700px); min-height: 420px; border: 0; }
+#netz-laden { font: inherit; font-weight: 700; color: var(--weiss); background: var(--gruen); border: 0; padding: 12px 24px; cursor: pointer; }
+#netz-laden:hover { background: var(--schwarz); }
 
-.inline-figure img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-}
+footer { background: var(--schwarz); color: var(--weiss); margin-top: 56px; padding-block: 32px; font-size: 14px; }
+footer p { margin: 0; }
+footer a { color: var(--weiss); }
 
-.inline-figure figcaption {
-    font-size: 12px;
-    color: #555555;
-    margin-top: 6px;
-    border-bottom: 1px solid #dddddd;
-    padding-bottom: 6px;
-}
-
-/* ---------- Fusszeile ---------- */
-footer {
-    text-align: center;
-    border-top: 4px solid #00883A;
-    padding: 20px 0;
-    margin-top: 50px;
-    font-size: 14px;
-    color: #000000;
+@media (min-width: 800px) {
+    .s4 { grid-column: span 4; }
+    .s5 { grid-column: span 5; }
+    .s7 { grid-column: span 7; }
+    .s8 { grid-column: span 8; }
 }
