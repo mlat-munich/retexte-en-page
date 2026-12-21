@@ -1,0 +1,588 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gexf xmlns="http://gexf.net/1.3" version="1.3" xmlns:viz="http://gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://gexf.net/1.3 http://gexf.net/1.3/gexf.xsd">
+  <meta lastmodifieddate="2026-12-21">
+    <creator>Gephi 0.11.3</creator>
+    <title></title>
+    <description></description>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static">
+    <attributes class="node" mode="static">
+      <attribute id="nodetype" title="nodetype" type="string"/>
+      <attribute id="date" title="date" type="string"/>
+      <attribute id="place" title="place" type="string"/>
+      <attribute id="library" title="library" type="string"/>
+      <attribute id="provenance" title="provenance" type="string"/>
+      <attribute id="author" title="author" type="string"/>
+      <attribute id="form" title="form" type="string"/>
+    </attributes>
+    <nodes>
+      <node id="A-HE 158" label="A-HE 158">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII"/>
+          <attvalue for="place" value="Heiligenkreuz"/>
+          <attvalue for="library" value="Stiftsbibliothek Heiligenkreuz"/>
+          <attvalue for="provenance" value="Heiligenkreuz (Austria)"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-244.47194" y="-142.07657"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="A-Wnhd 150" label="A-Wnhd 150">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII"/>
+          <attvalue for="place" value="Wien"/>
+          <attvalue for="library" value="Österreichische Nationalbibliothek"/>
+          <attvalue for="provenance" value="Klosterneuburg (Austria)"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="802.80505" y="-150.73839"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="D-KA 506" label="D-KA 506">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII-XIII"/>
+          <attvalue for="place" value="Karlsruhe"/>
+          <attvalue for="library" value="Badische Landesbibliothek"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-542.4958" y="2.4522398"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="F-MO Section médecine H 132" label="F-MO Section médecine H 132">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII"/>
+          <attvalue for="place" value="Montpellier"/>
+          <attvalue for="library" value="Bibliothèque interuniversitaire"/>
+          <attvalue for="provenance" value="(Pontigny?)"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="160.42378" y="242.88985"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="F-Pnm latin 12295" label="F-Pnm latin 12295">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII-XIII"/>
+          <attvalue for="place" value="Paris"/>
+          <attvalue for="library" value="Bibliothèque nationale de France"/>
+          <attvalue for="provenance" value="Corbie (France)"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-513.903" y="-241.15282"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="GB-Obc 13" label="GB-Obc 13">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII-XIII"/>
+          <attvalue for="place" value="Oxford"/>
+          <attvalue for="library" value="Brasenose College Library"/>
+          <attvalue for="provenance" value="Northern France"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-337.67532" y="-418.2055"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="V-CVbav Reg.lat. 147-I" label="V-CVbav Reg.lat. 147-I">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII"/>
+          <attvalue for="place" value="Vaticano"/>
+          <attvalue for="library" value="Biblioteca Apostolica Vaticana"/>
+          <attvalue for="provenance" value="France"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="349.67596" y="452.4101"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="AaronMonsFortitudinis" label="AaronMonsFortitudinis">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="393.21222" y="726.7662"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="AlgaHerbaAquae" label="AlgaHerbaAquae">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-131.64836" y="566.5366"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="AnnoAbIncarnationeDominiMCXII" label="AnnoAbIncarnationeDominiMCXII">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="114.582535" y="534.1715"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="A-R 23" label="A-R 23">
+        <attvalues>
+          <attvalue for="nodetype" value="Manuscript"/>
+          <attvalue for="date" value="XII"/>
+          <attvalue for="place" value="Rein"/>
+          <attvalue for="library" value="Stiftsbibliothek"/>
+          <attvalue for="provenance" value="Styria, Cistercian Abbey Rein (Austria)"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="129.30684" y="-528.22174"/>
+        <viz:color r="63" g="177" b="125"/>
+      </node>
+      <node id="Collatio" label="Collatio">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-511.34967" y="249.11008"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Collatio_Exc." label="Collatio_Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="571.2536" y="8.378696"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="DiePrimoEtDieOctauo" label="DiePrimoEtDieOctauo">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="721.66425" y="-389.96457"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="DiuisionesArtisGrammaticae" label="DiuisionesArtisGrammaticae">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-108.35591" y="826.77747"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="DulceSubHoc_Incompl." label="DulceSubHoc_Incompl.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Poetry"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="349.49948" y="-744.7761"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Epistola" label="Epistola">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-41.889492" y="-297.3383"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Epitoma" label="Epitoma">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="202.9361" y="-220.48016"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="GomorMaiorInOseae" label="GomorMaiorInOseae">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="150.44962" y="805.85126"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="LignoCrucis" label="LignoCrucis">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-150.43987" y="-820.1504"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="OremusCumDicit" label="OremusCumDicit">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="493.98767" y="-229.93188"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="SenecaMagisterFuit" label="SenecaMagisterFuit">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="603.52405" y="564.48517"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Hier._Vir.Ill._Exc." label="Hier._Vir.Ill._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+          <attvalue for="form" value="Prose"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="293.53888" y="20.539536"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Ps.Sen.Epist.Paul." label="Ps.Sen.Epist.Paul.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="4.6064878" y="-2.3523688"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="HildLav_CuraLaborMeritumSumpti" label="HildLav_CuraLaborMeritumSumpti">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-270.1767" y="109.78824"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Sen._Epist._Exc." label="Sen._Epist._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="481.7213" y="243.15495"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Bach_Ep.Ianuar." label="Bach_Ep.Ianuar.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="366.38348" y="-448.84064"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="PetrDam_Ep.Abdicat.Episc." label="PetrDam_Ep.Abdicat.Episc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="105.28666" y="-809.4886"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="GebSalz_Ep.Herim.Mett." label="GebSalz_Ep.Herim.Mett.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="575.95264" y="-602.6768"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Silv.II_Serm.Inform.Episc." label="Silv.II_Serm.Inform.Episc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-128.18867" y="-560.9937"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Ps.Matth._Exc." label="Ps.Matth._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-574.099" y="586.26105"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Ps.Chromat._Exc." label="Ps.Chromat._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-737.4695" y="385.00092"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Ps.Sen.mor._Exc." label="Ps.Sen.mor._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-88.009735" y="287.39078"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Cypr._AdDonat._Incompl." label="Cypr._AdDonat._Incompl.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-365.3745" y="738.1657"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Sol._Coll.Rer.Mem._Incompl." label="Sol._Coll.Rer.Mem._Incompl.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-342.7075" y="429.03778"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="RadCor_Exp.Lam.Hier." label="RadCor_Exp.Lam.Hier.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-807.9957" y="134.55243"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Verb.Copia_Exc." label="Verb.Copia_Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-809.67993" y="-117.714935"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Sen._Epist." label="Sen._Epist.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-587.1258" y="-566.28815"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Aug._Trin." label="Aug._Trin.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-390.80313" y="-718.26416"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Aug._Conf." label="Aug._Conf.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="-746.223" y="-367.7068"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="IvoChart_Ep._Exc." label="IvoChart_Ep._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="822.2775" y="112.89132"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+      <node id="Sen._Clem._Exc." label="Sen._Clem._Exc.">
+        <attvalues>
+          <attvalue for="nodetype" value="Text"/>
+        </attvalues>
+        <viz:size value="10.0"/>
+        <viz:position x="736.9944" y="350.7507"/>
+        <viz:color r="238" g="121" b="147"/>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="82" source="A-HE 158" target="Hier._Vir.Ill._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="83" source="A-HE 158" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="84" source="A-HE 158" target="HildLav_CuraLaborMeritumSumpti">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="85" source="A-HE 158" target="Sen._Epist._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="86" source="A-HE 158" target="Collatio_Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="87" source="A-HE 158" target="Epistola">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="88" source="A-HE 158" target="Epitoma">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="89" source="A-R 23" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="90" source="A-R 23" target="Bach_Ep.Ianuar.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="91" source="A-R 23" target="PetrDam_Ep.Abdicat.Episc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="92" source="A-R 23" target="GebSalz_Ep.Herim.Mett.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="93" source="A-R 23" target="DiePrimoEtDieOctauo">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="94" source="A-R 23" target="Silv.II_Serm.Inform.Episc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="95" source="A-R 23" target="Collatio_Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="96" source="A-R 23" target="Epistola">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="97" source="A-R 23" target="Epitoma">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="98" source="A-R 23" target="OremusCumDicit">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="99" source="A-R 23" target="LignoCrucis">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="100" source="A-R 23" target="DulceSubHoc_Incompl.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="101" source="A-Wnhd 150" target="Hier._Vir.Ill._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="102" source="A-Wnhd 150" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="103" source="A-Wnhd 150" target="Sen._Epist._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="104" source="A-Wnhd 150" target="Collatio_Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="105" source="A-Wnhd 150" target="Epistola">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="106" source="A-Wnhd 150" target="Epitoma">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="107" source="D-KA 506" target="Ps.Matth._Exc." weight="3.0">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="108" source="D-KA 506" target="Ps.Chromat._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="111" source="D-KA 506" target="Collatio">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="112" source="D-KA 506" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="113" source="D-KA 506" target="HildLav_CuraLaborMeritumSumpti">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="114" source="F-MO Section médecine H 132" target="Collatio">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="115" source="F-MO Section médecine H 132" target="Ps.Sen.mor._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="116" source="F-MO Section médecine H 132" target="Hier._Vir.Ill._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="117" source="F-MO Section médecine H 132" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="118" source="F-MO Section médecine H 132" target="HildLav_CuraLaborMeritumSumpti">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="119" source="F-MO Section médecine H 132" target="Sen._Epist._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="120" source="F-MO Section médecine H 132" target="Cypr._AdDonat._Incompl.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="121" source="F-MO Section médecine H 132" target="Sol._Coll.Rer.Mem._Incompl.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="122" source="F-Pnm latin 12295" target="RadCor_Exp.Lam.Hier.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="123" source="F-Pnm latin 12295" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="124" source="F-Pnm latin 12295" target="Verb.Copia_Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="125" source="F-Pnm latin 12295" target="Collatio">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="126" source="GB-Obc 13" target="Sen._Epist.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="127" source="GB-Obc 13" target="HildLav_CuraLaborMeritumSumpti">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="128" source="GB-Obc 13" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="129" source="GB-Obc 13" target="Verb.Copia_Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="130" source="GB-Obc 13" target="Collatio">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="131" source="GB-Obc 13" target="Aug._Trin.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="132" source="GB-Obc 13" target="Aug._Conf.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="133" source="V-CVbav Reg.lat. 147-I" target="IvoChart_Ep._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="134" source="V-CVbav Reg.lat. 147-I" target="AnnoAbIncarnationeDominiMCXII">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="135" source="V-CVbav Reg.lat. 147-I" target="Collatio">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="136" source="V-CVbav Reg.lat. 147-I" target="Hier._Vir.Ill._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="137" source="V-CVbav Reg.lat. 147-I" target="Ps.Sen.Epist.Paul.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="138" source="V-CVbav Reg.lat. 147-I" target="Sen._Clem._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="139" source="V-CVbav Reg.lat. 147-I" target="SenecaMagisterFuit">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="140" source="V-CVbav Reg.lat. 147-I" target="Sen._Epist._Exc.">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="141" source="V-CVbav Reg.lat. 147-I" target="AaronMonsFortitudinis">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="142" source="V-CVbav Reg.lat. 147-I" target="GomorMaiorInOseae">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="143" source="V-CVbav Reg.lat. 147-I" target="AlgaHerbaAquae">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+      <edge id="144" source="V-CVbav Reg.lat. 147-I" target="DiuisionesArtisGrammaticae">
+        <viz:color r="0" g="194" b="112"/>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
