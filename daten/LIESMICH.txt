@@ -1,0 +1,1 @@
+Hier netzwerk.gexf ablegen (Export aus Gephi).
