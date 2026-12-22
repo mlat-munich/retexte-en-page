@@ -6,11 +6,11 @@ a:hover { text-decoration: underline; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--schwarz); outline-offset: 2px; }
 
 header, main, footer { padding-inline: max(20px, calc((100% - 880px) / 2)); }
+.hero { padding-inline: max(20px, calc((100% - 1200px) / 2)); }
 header { display: flex; align-items: center; gap: 20px; padding-block: 18px; border-bottom: 1px solid var(--linie); }
-header img { width: 96px; height: 96px; object-fit: contain; flex: none; }
 header strong { color: var(--gruen); font-size: 21px; }
 
-h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 40px 0 20px; }
+h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 20px; }
 h2 { font-size: 30px; line-height: 1.2; margin-bottom: 20px; }
 h3 { font-size: 19px; margin: 22px 0 10px; }
 p { margin-bottom: 14px; }
@@ -25,7 +25,7 @@ ul { list-style: none; margin-bottom: 16px; }
 li { position: relative; padding-left: 22px; margin-bottom: 8px; }
 li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 7px; height: 7px; background: var(--gruen); }
 
-.aktuelles { background: var(--gruen-hell); padding: 28px; }
+.aktuelles { background: rgba(238,246,241,.88); padding: 28px; }
 .aktuelles p { margin: 0; }
 
 /* Aufklappbare Abschnitte */
@@ -55,3 +55,38 @@ details[open] { padding-bottom: 12px; }
 footer { background: var(--schwarz); color: #fff; margin-top: 40px; padding-block: 36px; font-size: 15px; }
 footer h2 { font-size: 20px; }
 footer a { color: #fff; text-decoration: underline; }
+
+/* ---------- Kopfbereich grau, breit, Bild rechts ---------- */
+.hero { background: rgba(236,236,236,.9); display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; padding-block: 48px; }
+.hero .teaser { margin: 0; }
+.hero figure { margin: 0; }
+.hero figure img { width: 100%; max-height: 440px; object-fit: contain; object-position: left top; }
+main { padding-bottom: 20px; }
+
+/* ---------- Bilder rechts neben dem Text ---------- */
+.mit-bild { display: grid; grid-template-columns: 1fr 220px; gap: 28px; align-items: start; }
+.mit-bild figure { margin: 0; }
+.mit-bild figure img { width: 100%; max-height: 300px; object-fit: contain; object-position: left top; }
+
+/* ---------- Siegel im Hintergrund, unten/rechts angeschnitten ---------- */
+.siegel { position: fixed; right: -14vmin; bottom: -14vmin; width: 62vmin; height: 62vmin; z-index: -1; pointer-events: none; filter: grayscale(1); opacity: .08; }
+
+/* ---------- Verschachtelte Aufklapper ---------- */
+details.unter { border-top: 0; border-bottom: 1px solid var(--linie); }
+details.unter:last-child { border-bottom: 0; }
+details.unter > summary { font-size: 17px; padding: 12px 0; }
+details.unter > summary::after { font-size: 24px; }
+details.unter[open] { padding-bottom: 8px; }
+details > details.unter:first-of-type { margin-top: 4px; }
+.sigle { display: inline-block; background: var(--gruen-hell); color: var(--gruen); font-weight: 700; font-size: 14px; padding: 2px 10px; border-left: 4px solid var(--gruen); }
+h4 { font-size: 16px; margin: 18px 0 8px; color: var(--gruen); }
+
+/* ---------- Gephi: breiter als die Textspalte ---------- */
+.breit { width: min(1280px, calc(100vw - 40px)); margin: 36px 0; position: relative; left: 50%; transform: translateX(-50%); }
+.breit h3 { margin-top: 0; }
+#netzwerk iframe { height: min(80vh, 760px); }
+
+@media (max-width: 760px) {
+    .hero, .mit-bild { grid-template-columns: 1fr; gap: 24px; }
+    .mit-bild figure { max-width: 260px; }
+}
